@@ -1,0 +1,12 @@
+﻿# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.rsuser
+
+# Build
+bin/
+obj/
+build/
+[Bb]uild*/
