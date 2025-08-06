@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HRM_PNS_V2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+62ce4b4149a8b361dc01466c9da6c6c0704887f5")]
 [assembly: System.Reflection.AssemblyProductAttribute("HRM_PNS_V2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HRM_PNS_V2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
